@@ -13,7 +13,7 @@ The gameplay rules :
 4. Kejutan Acak : Bersiaplah untuk kejadian tak terduga yang bisa membantumu atau menyulitkanmu.
 
 -Demo Video- 
-Link Youtube : 
+Link Youtube : https://youtu.be/662-getdYxI
 
 [index.html](https://github.com/user-attachments/files/22997836/index.html)
 <!DOCTYPE html>
